@@ -1,7 +1,8 @@
 Using Wrapper is Best Practice, especially in the Corporate Environment.
 
 Advantages
+
 * In an environment out of your control, it allows you to use a specific maven version
 * It makes your code more portable
 
-...
+https://www.baeldung.com/maven-wrapper[Baeldung Howto]
