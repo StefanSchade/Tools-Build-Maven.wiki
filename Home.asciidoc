@@ -1,3 +1,4 @@
 = Table of Contents
 
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Getting-Started:-Hello-World[Getting Started: Hello World]
+* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Project-Object-Model-pom[Project Object Model (pom.xml)]
