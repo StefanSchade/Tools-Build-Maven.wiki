@@ -1,1 +1,5 @@
-...
+* pom.xml central project descriptor
+* xmlschema: maven-4.0.0.xsd
+* poms can inherit from parent
+* sub-modules also inherit
+* **effective pom** is the pom.xml with all inherited properties (`mvn help:effective-pom`)
