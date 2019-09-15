@@ -6,6 +6,7 @@ The setup of the project is facilitated by the use of an IDE, so we start with I
 
 * IntelliJ (installation see https://github.com/StefanSchade/development-tools/wiki/IDE:-IntelliJ[here])
 * Maven (installation see https://github.com/StefanSchade/development-tools/wiki/Build-Tool:-Maven[here])
+* We assuem you are on Java 11
 
 == Creating the Maven Project in IntelliJ
 
@@ -23,7 +24,7 @@ The setup of the project is facilitated by the use of an IDE, so we start with I
 
 * first thing you see is the pom.xml
 
-.pom.xml of a newly created maven project in IntelliJIDEA
+.pom.xml ofa a newly created maven project in IntelliJIDEA
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
@@ -36,6 +37,19 @@ The setup of the project is facilitated by the use of an IDE, so we start with I
     <artifactId>MyFirstMavenProject</artifactId>
     <version>1.0-SNAPSHOT</version>
 
-</project
+</project>
 ----
+
+* after the close of the "version"-tag (`</version>) add the following xml block (needed for Java 11)
+.`<properties>` block for the pom.xml
+----
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <java.version>11</java.version>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+    </properties>
+----
+
 
