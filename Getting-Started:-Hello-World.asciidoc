@@ -1,3 +1,12 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
 = first project with https://www.jetbrains.com/idea/[IntelliJ]
 
 The setup of the project is facilitated by the use of an IDE, so we start with IntelliJ (wiki on the use of the IDE see  https://github.com/StefanSchade/IDE-IntelliJ/wiki[here])
