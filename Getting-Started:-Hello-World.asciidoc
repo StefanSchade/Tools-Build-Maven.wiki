@@ -116,6 +116,30 @@ image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvni
   ** mvn package
 * watch how the file structure in the IDE is changing. Clean removes the target directory and package creates it again
 
+= Add a dependency to the project
+
+* In the IDE edit the pom.xml to include the following dependency. Note how the IDE helps you along with the typing.
+
+.dependency section in pom.xml contains the so calles maven coordinates
+[source, xml]
+----
+    <dependencies>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-lang3</artifactId>
+            <version>3.1</version>
+        </dependency>
+    </dependencies>
+----
+
+Now use the new library in the java code
+
+.java code with String.utils
+[source, java]
+----
+         System.out.println(StringUtils.capitalize("this will be capitalized"));
+----
+
 = Wrap up
 
 IMPORTANT: If you use the "Build" Comand of your IDE, the IDE is going to organise the build process, if You use the Maven Comands as we have done, this is something different. The two processes might come in conflict, so it is best to stick to the Maven builds.
