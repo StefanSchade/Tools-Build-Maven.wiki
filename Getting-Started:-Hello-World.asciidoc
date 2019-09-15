@@ -106,3 +106,9 @@ image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvni
   ** mvn clean 
   ** mvn package
 * watch how the file structure in the IDE is changing. Clean removes the target directory and package creates it again
+
+= Wrap up
+
+IMPORTANT: If you use the "Build" Comand of your IDE, the IDE is going to organise the build process, if You use the Maven Comands as we have done, this is something different. The two processes might come in conflict, so it is best to stick to the Maven builds.
+
+TIP: If something is not working properly, try using Maven clean to remove any reminents of prior builds 
