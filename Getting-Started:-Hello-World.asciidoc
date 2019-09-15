@@ -52,4 +52,38 @@ The setup of the project is facilitated by the use of an IDE, so we start with I
     </properties>
 ----
 
+* navigate to the folder: `src/main/java` in your project (this is where the java sources go)
+
+.location of the java source code in your maven project
+image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvnidea03[]
+
+* Create a new Java Class with File -> New -> JavaClass
+* enter some simple code
+
+[source, java]
+----
+public class MyFirstMavenProject {
+
+    public static void main(String[] args) {
+        System.out.println("Hello");
+        System.out.println("this");
+        System.out.println("is");
+        System.out.println("my");
+        System.out.println("first Maven Project");
+    }
+}
+----
+
+== Building
+
+* on the right side of the screen click on the small maven symbol (see picture)
+
+.here you can expand your maven project
+image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvnidea03[]
+
+* Now you can run the various mvn lifecycle comands. Try
+  ** clean
+  ** package
+
+* Now in the tree you see the target directory appearing and the jar that was created by maven.
 
