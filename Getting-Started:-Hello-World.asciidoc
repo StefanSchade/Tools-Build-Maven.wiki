@@ -1,0 +1,22 @@
+= first project with https://www.jetbrains.com/idea/[IntelliJ]
+
+The setup of the project is facilitated by the use of an IDE, so we start with IntelliJ (wiki on the use of the IDE see  https://github.com/StefanSchade/IDE-IntelliJ/wiki[here])
+
+== Requirements
+
+* IntelliJ (installation see https://github.com/StefanSchade/development-tools/wiki/IDE:-IntelliJ[here])
+* Maven (installation see https://github.com/StefanSchade/development-tools/wiki/Build-Tool:-Maven[here])
+
+== Creating the Maven Project in IntelliJ
+
+* Select File -> New -> Project
+* In the dialog, select "Maven project" and do not select an archetype (these are templates)
+* Specify
+   ** **GroupId** -> select your group id, convention is reverse of your url like java package names
+   ** **Artifactid** -> Name of the project "MyFirstMavenProject"
+   ** **Version** -> Predefined value `1.0-SNAPSHOT` is fine
+* Click "Next"
+* Select a project name and location, just as with any other IntelliJ IDEA project (this example is on [GitHub]
+* Click "Finish"
+
+
