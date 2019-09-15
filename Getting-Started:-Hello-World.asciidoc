@@ -19,4 +19,23 @@ The setup of the project is facilitated by the use of an IDE, so we start with I
 * Select a project name and location, just as with any other IntelliJ IDEA project (this example is on [GitHub]
 * Click "Finish"
 
+== Adjust your newly created project
+
+* first thing you see is the pom.xml
+
+.pom.xml of a newly created maven project in IntelliJIDEA
+[source,xml]
+----
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>de.stefanschade</groupId>
+    <artifactId>MyFirstMavenProject</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+</project
+----
 
