@@ -98,3 +98,11 @@ image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvni
 
 = switch to the shell
 
+* Switch to the shell by **clicking** on the tab of one of the pom.xml **with a pressed Control key**
+* in the following dialog, select the top line
+* an explorer should open and you should be in the directory, the pom.xml is stored in
+* delete the adress line and enter `cmd` there to start a shell in this directory
+* now you can type the Maven comands in the shell directly. Try:
+  ** mvn clean 
+  ** mvn package
+* watch how the file structure in the IDE is changing. Clean removes the target directory and package creates it again
