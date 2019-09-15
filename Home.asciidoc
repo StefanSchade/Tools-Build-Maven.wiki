@@ -2,6 +2,7 @@
 
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Getting-Started:-Hello-World[Getting Started: Hello World]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Maven-Wagon[Maven Wagon]
+* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Build-Lifecycles[Build Lifecycles]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Maven-Dependencies[Maven Dependencies]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Maven-Coordinates[Maven Coordinates]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Maven-Repositories[Maven Repositories]
