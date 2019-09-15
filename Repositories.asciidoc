@@ -1,1 +1,9 @@
-...
+Maven Repositories are a location where project artifacts are stored
+
+* Types:
+* Local - Repository on local file system - <user home>/.m2/
+* Central - Public repository hosted by Maven community - https://repo1.maven.org/maven2
+* Remote - Other locations which can be public or private
+  ** JBoss, Oracle, Atlassian, Google Android
+  ** Private - hosted by companies for internal artifacts
+
