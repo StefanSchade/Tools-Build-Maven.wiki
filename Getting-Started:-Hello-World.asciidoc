@@ -79,11 +79,22 @@ public class MyFirstMavenProject {
 * on the right side of the screen click on the small maven symbol (see picture)
 
 .here you can expand your maven project
-image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvnidea03[]
+image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvnidea05[]
 
 * Now you can run the various mvn lifecycle comands. Try
   ** clean
   ** package
 
 * Now in the tree you see the target directory appearing and the jar that was created by maven.
+
+
+.the lifecycle comands in the ide 
+image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvnidea06[]
+
+
+.the target directory with the generated jar
+image::https://github.com/StefanSchade/Tools-Build-Maven/blob/master/images/mvnidea07[]
+
+
+= switch to the shell
 
