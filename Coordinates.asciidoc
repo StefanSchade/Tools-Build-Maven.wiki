@@ -20,7 +20,9 @@
 
 == Version
 
-* Example for typical Version format `3.2.1-834-beta`
+=== typical Version
+
+* **Example:** format `3.2.1-834-beta`
   ** **Major** Version - first Number
   ** **Minor** Version - second Number
   ** **Incremental** Version (aka **Patch**) - third Number
