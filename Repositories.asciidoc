@@ -28,4 +28,6 @@ Configuration defines search sequence
   ..central
   ..others
 
-Repository is in `C:\Users\schades\.m2\repository`
+Repository is in `C:\Users\schades\.m2\repository` on Windows and in the equivalent directory on mac and Linux
+
+
