@@ -1,4 +1,17 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== various
+
 https://maven.apache.org/wagon/
+
+== What is it?
 
 Maven Wagon is a unified Maven API
 * Maven Wagon is a transport abstraction for artifact and repository handling code
@@ -13,4 +26,5 @@ Available Providers:
 * SSH/SCP
 * WebDAV
 * SCM (In Progress)
+
 
