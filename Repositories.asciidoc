@@ -25,8 +25,8 @@ Configuration defines search sequence
 . Project
 . Local in /.m2
 . Remote
-  ..central
-  ..others
+  .. central
+  .. others
 
 Repository is in `C:\Users\schades\.m2\repository` on Windows and in the equivalent directory on mac and Linux
 
