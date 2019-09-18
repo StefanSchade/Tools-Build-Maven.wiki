@@ -38,4 +38,9 @@ Repository is in `C:\Users\schades\.m2\repository` on Windows and in the equival
 
 Directory structured by group id like java code in packages
 
+=== various
+
+Browser view on maven central: https://mvnrepository.com/
+
+
 
