@@ -4,4 +4,4 @@ Maven Coordinates are used to identify artifacts
   ** **groupId** - Typically unique to an organization. Often the organization’s reverse domain is used. But not always. Can be just ‘junit’.
   ** **artifactId** - typically the project name. A descriptor for the artifact
   ** **version** - refers to a specific version of the project.
-* groupId and version can be inherited from a parent POM.
+* groupId and version can be inherited from a parent https://github.com/StefanSchade/Tools-Build-Maven//wiki/Project-Object-Model-(pom.xml)[POM].
