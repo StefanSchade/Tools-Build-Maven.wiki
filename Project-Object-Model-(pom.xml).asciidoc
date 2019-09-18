@@ -1,5 +1,21 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== POM = Project Object Model
+
 * pom.xml central project descriptor
-* xmlschema: maven-4.0.0.xsd
-* poms can inherit from parent
+* **xmlschema:** maven-4.0.0.xsd
+* poms can inherit from parent ** heavily used in spring**
 * sub-modules also inherit
-* **effective pom** is the pom.xml with all inherited properties (`mvn help:effective-pom`)
+
+**effective pom** is the pom.xml with all inherited properties (`mvn help:effective-pom`)
+
+
+To retrieve the xsd in IntelliJ create a new maven project, navigate to the generated pom.xml and crl+click on the xsd in the xml
+
