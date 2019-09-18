@@ -16,3 +16,6 @@ Maven Repositories are a location where project artifacts are stored
     *** Public: JBoss, Oracle, Atlassian, Google Android but also Vendors like Camunda
     *** Private: hosted by companies for internal artifacts
 
+Configuration defines search priority
+
+
