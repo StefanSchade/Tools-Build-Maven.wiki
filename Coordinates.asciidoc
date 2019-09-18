@@ -1,7 +1,33 @@
-Maven Coordinates are used to identify artifacts
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Maven Coordinates are used to identify artifacts
 
 * Together, they identify a ‘location’ in a Maven repository.
   ** **groupId** - Typically unique to an organization. Often the organization’s reverse domain is used. But not always. Can be just ‘junit’.
   ** **artifactId** - typically the project name. A descriptor for the artifact
   ** **version** - refers to a specific version of the project.
+
+== Group ID
+
 * groupId and version can be inherited from a parent https://github.com/StefanSchade/Tools-Build-Maven//wiki/Project-Object-Model-(pom.xml)[POM].
+
+== Version
+
+* Example for typical Version format `3.2.1-834-beta`
+  ** **Major** Version - first Number
+  ** **Minor** Version - second Number
+  ** **Incremental** Version (aka **Patch**) - third Number
+  ** **Build No** from Continous Integration Build
+  ** **Qualifier** String
+
+* Most common is the combination Major-Minor-Incremental
+
+
+
