@@ -29,5 +29,12 @@
 
 * Most common is the combination Major-Minor-Incremental
 
+=== Snapshot
+
+Snapshot suffix is important qualifier for MAVEN
+* tells Maven, it is a development version
+* not stable, Maven checks for updates
+* Maven will check first local, then remote repos
+* Frequency of the checks can be configured (default once per day)
 
 
