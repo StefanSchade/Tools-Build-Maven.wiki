@@ -30,4 +30,12 @@ Configuration defines search sequence
 
 Repository is in `C:\Users\schades\.m2\repository` on Windows and in the equivalent directory on mac and Linux
 
+== What is stored in the Repo
+
+* Pom
+* Jar
+* documentation (optional)
+
+Directory structured by group id like java code in packages
+
 
