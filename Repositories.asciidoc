@@ -1,3 +1,12 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
 Maven Repositories are a location where project artifacts are stored
 
 * Types:
