@@ -28,4 +28,4 @@ Configuration defines search sequence
   ..central
   ..others
 
-
+Repository is in `C:\Users\schades\.m2\repository`
