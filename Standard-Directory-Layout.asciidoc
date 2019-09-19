@@ -1,0 +1,37 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+See also https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html[here]
+
+== Standard
+
+* in the old days there really was no fixed standard directory layout
+* maven actually set this standard
+
+== Layout
+
+* source
+  ** main: main files for the project
+  ** test: any test components
+
+within each of those sources organized by language and a resource folder
+       
+* source
+    ** main / test
+       *** scala
+       *** java
+            ***** java packages
+       *** resoruces
+
+the ressoruce folder would contain images, xmls, etc...
+test will have its own resources directory
+
+**You can change the locations, but this is not recomended**
+
+
