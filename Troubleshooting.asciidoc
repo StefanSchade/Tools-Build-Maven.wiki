@@ -39,4 +39,44 @@ WARNING Failed to retrieve plugin descriptor for org.apache.maven.plugins
 
 === Solution
 
+Appears some proxy is causing the problem. Check if you can access from browser this.
+
+`https://repo.maven.apache.org/maven2/`
+
+
+If it is the proxy thing, edit ${user.home}/.m2/settings.xml and set this.
+[source, xml]
+----
+<settings>
+  <activeProfiles>
+    <!--make the profile active all the time -->
+    <activeProfile>securecentral</activeProfile>
+  </activeProfiles>
+  <profiles>
+    <profile>
+      <id>securecentral</id>
+      <!--Override the repository (and pluginRepository) "central" from the
+         Maven Super POM -->
+      <repositories>
+        <repository>
+          <id>central</id>
+          <url>http://repo1.maven.org/maven2</url>
+          <releases>
+            <enabled>true</enabled>
+          </releases>
+        </repository>
+      </repositories>
+      <pluginRepositories>
+        <pluginRepository>
+          <id>central</id>
+          <url>http://repo1.maven.org/maven2</url>
+          <releases>
+            <enabled>true</enabled>
+          </releases>
+        </pluginRepository>
+      </pluginRepositories>
+    </profile>
+  </profiles>
+</settings>
+----
 
