@@ -37,11 +37,13 @@ WARNING Failed to retrieve plugin descriptor for org.apache.maven.plugins
 
 === Anlaysis
 
-maven central could not be accessed due to proxy settings
+maven central could not be accessed due to proxy settings. Appears some proxy is causing the problem. 
 
-=== Solution: Override the repository (and pluginRepository) "central" from the Maven Super POM 
+=== Solution: 
 
-Appears some proxy is causing the problem. Check if you can access from browser this.
+Override the repository (and pluginRepository) "central" from the Maven Super POM 
+
+Check if you can access from browser this.
 
 `https://repo.maven.apache.org/maven2/`
 
