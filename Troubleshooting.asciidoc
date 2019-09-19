@@ -11,18 +11,18 @@
 
 === Occurence:
 
-First use of: `mvn dependency:tree`
+The first use of: `mvn dependency:tree` failed.
 
-=== Result:
+=== Description:
 
-**First**
+**First ** there were warnings indicating that plugins could not be retrieved
  
 [source]
 -----
 WARNING Failed to retrieve plugin descriptor for org.apache.maven.plugins
 -----
 
-**Then** 
+**Then** the missing pluggins caused the build to fail
 
 [source]
 -----
@@ -37,12 +37,13 @@ WARNING Failed to retrieve plugin descriptor for org.apache.maven.plugins
 
 === Anlaysis
 
-=== Solution
+maven central could not be accessed due to proxy settings
+
+=== Solution: Override the repository (and pluginRepository) "central" from the Maven Super POM 
 
 Appears some proxy is causing the problem. Check if you can access from browser this.
 
 `https://repo.maven.apache.org/maven2/`
-
 
 If it is the proxy thing, edit ${user.home}/.m2/settings.xml and set this.
 [source, xml]
