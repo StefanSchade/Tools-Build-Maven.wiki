@@ -7,3 +7,4 @@
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Coordinates[Coordinates]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Repositories[Repositories]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Project-Object-Model-(pom.xml)[Project Object Model (pom.xml)]
+* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Troubleshooting[Troubleshooting]
