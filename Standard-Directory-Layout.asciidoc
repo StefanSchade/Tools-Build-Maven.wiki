@@ -12,7 +12,7 @@ See also https://maven.apache.org/guides/introduction/introduction-to-the-standa
 == Standard
 
 * in the old days there really was no fixed standard directory layout
-* maven actually set this standard
+* maven actually set this standard, others e.g. gradle are using it as well
 
 == Layout
 
