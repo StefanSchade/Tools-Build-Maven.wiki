@@ -13,32 +13,30 @@
 
 First use of: `mvn dependency:tree`
 
-=== Occurence:
+=== Result:
 
-**First** 
+**First**
+ 
 [source]
 -----
 WARNING Failed to retrieve plugin descriptor for org.apache.maven.plugins
-**Then** 
 -----
+
+**Then** 
 
 [source]
 -----
 [INFO] ------------------------------------------------------------------------
-
 [INFO] BUILD FAILURE
-
 [INFO] ------------------------------------------------------------------------
-
 [INFO] Total time:  2.320 s
-
 [INFO] Finished at: 2019-09-18T22:25:10+02:00
-
 [INFO] ------------------------------------------------------------------------
-
 [ERROR] No plugin found for prefix 'dependency' in the current project and in the plugin groups [org.apache.maven.plugins, org.codehaus.mojo] available from the repositories [local (C:\Users\schades\.m2\repository), central (https://repo.maven.apache.org/maven2)] -> [Help 1]
-
-[ERROR]
 -----
+
+=== Anlaysis
+
+=== Solution
 
 
