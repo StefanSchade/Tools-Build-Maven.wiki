@@ -1,3 +1,6 @@
+Based on https://github.com/takari/maven-wrapper/blob/master/README.md[this] GitHub project.
+
+
 Using Wrapper is Best Practice, especially in the Corporate Environment.
 
 Advantages
@@ -6,3 +9,5 @@ Advantages
 * It makes your code more portable
 
 https://www.baeldung.com/maven-wrapper[Baeldung Howto]
+
+
