@@ -43,6 +43,12 @@ override version
 * mvn -N io.takari:maven:wrapper -Dmaven=3.6.0 to specify a specific version
 
 
+== result
+
+* anyone with java and internet access (proxy) you can use mvn
+* if your limited in your environment because your coproration sticks with an oder maven version you get around that
+* your project becomes more 
+
 
 
 
