@@ -27,6 +27,20 @@ run plugin from takari: `mvn -N io.takari:maven:wrapper`
 [INFO] Repo URL in properties file: https://repo.maven.apache.org/maven2
 ----
 
+this did the following
+* create a comand ./mvnw (maven wrapper) in the path
+* create a subdirectory ./mvn with the local installation of maven within the project
+
+checl version as follows
+* go to ./mvn/wrapper
+* look at maven-wrapper.properties
+
 override version
+* go to the directory main folder (again, where the pom is)
+* mvn -N io.takari:maven:wrapper -Dmaven=3.6.0 to specify a specific version
+
+
+
+
 
 
