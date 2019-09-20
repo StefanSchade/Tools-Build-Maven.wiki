@@ -40,9 +40,8 @@ one common mistake
 
 * three phases
   ** preclean
-  ** clean   -> Plugin binding: Maven Clean Plugin / Goal: clean
+  ** clean   -> Plugin binding by default: Maven Clean Plugin / Goal: clean
   ** postclean
-
 
 == Default
 
