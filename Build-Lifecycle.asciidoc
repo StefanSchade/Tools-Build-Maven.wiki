@@ -7,4 +7,55 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== Table of Contents
+== Basics
+* see https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html[here]
+
+
+* Build Lifecycles are important, foundational concept
+
+* Lifecycle is a group of steps (= phases),
+* Each phase can be bound to a plugin goal
+* so Lifecylces are a framework in which plugins get called
+* Work done in Maven is done by plugins
+
+== Basics
+
+* Out of the box 3 predefined lifecycles:
+  ** clean: Cleans up everything, deletes any generated or compiled artifact (target dir)
+    *** plugin binding by default
+  ** default: Build and deployment, compiling testing integration testing , packaging deployment
+    *** no plugin bindings by default
+    *** bindings are defined by each packaging type of pom
+    *** unique
+  ** site:
+    *** default plugin binding
+    *** build website for your project
+
+
+one common mistake
+  * lifecycle phases "goals"
+  * shoud be pluggin goals
+
+== Clean lifecycle
+
+* three phases
+  ** preclean
+  ** clean   -> Plugin binding: Maven Clean Plugin / Goal: clean
+  ** postclean
+
+
+== Default
+
+* Phases (high level)
+  ** Validate
+  ** Compile
+  ** Test
+  ** Package
+  ** Verify 
+  ** Intstall
+  ** Deploy 
+
+in reality many many more phases
+
+
+
