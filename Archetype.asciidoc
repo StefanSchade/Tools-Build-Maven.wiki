@@ -7,16 +7,32 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-
 == What are Archetypes
 
 * Project templates
 * Provided by maven, 3rd parties or you can make them yourself
+* good way to start off with a maven project, acctually IntelliJ also offers to use archtypes (incl. many 3rd party ones)
+
 
 == Standard Archtypes
 
-
 Maven Website https://maven.apache.org/guides/introduction/introduction-to-archetypes.html[general information] and https://maven.apache.org/archetypes/index.html[description of the individual Archtypes]
 
-* easiest one: maven-archetype-simple	
+* easiest one: https://maven.apache.org/archetypes/maven-archetype-simple/[maven-archetype-simple] under "Usage" there is the comand to generate this (archetype is the pluggin, generate is the goal, -D is the argument)
+
+`mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-simple -DarchetypeVersion=1.4`
+
+* there is also a `site` archtype to generate web pages
+
+
+== Enterprise Use Case
+
+If you want to genereate many project, e.g. many microservices Cookie-Cutter like, you can create your own archtype and generate the various services with the archtype mechanism
+
+== Alternatives
+
+Especially for Sprint using a Spring Initializer
+
+
+
 
