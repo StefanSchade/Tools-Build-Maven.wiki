@@ -1,1 +1,29 @@
-...
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Plugins General
+
+* Maven is just a framework to run plugins within
+* 80% of the time standard plugins
+
+so the question is
+
+* how to use these
+* how to configure them for different usecases
+
+
+== Overview
+
+
+== Lifecycle CLEAN
+
+* has only one goal CLEAN
+* purpouse: remove files generated during build
+* by default removes target directory project root and submodule root folders
+
