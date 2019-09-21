@@ -1,0 +1,22 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+
+== What are Archetypes
+
+* Project templates
+* Provided by maven, 3rd parties or you can make them yourself
+
+== Standard Archtypes
+
+
+Maven Website https://maven.apache.org/guides/introduction/introduction-to-archetypes.html[general information] and https://maven.apache.org/archetypes/index.html[description of the individual Archtypes]
+
+* easiest one: maven-archetype-simple	
+
