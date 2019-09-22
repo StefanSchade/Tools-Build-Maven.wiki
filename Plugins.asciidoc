@@ -32,9 +32,9 @@ so the question is
 |DEFAULT         | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#214-Surefire-POJO-Test[surefire]  | test                | execute tests for the project
 |DEFAULT         | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#215-Jar[jar]       | jar                 | build jar
 |DEFAULT         | jar       | test-jar            | test the jar
-|DEFAULT         | deploy    | deploy              | deploy project
+|DEFAULT         | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#216-deploy[deploy]    | deploy              | deploy project
 |DEFAULT         | deploy    | deploy-file         | deploy a specific artifact (e.g. to a maven repo)
-|SITE            | site      | site                | generate web site build with maven (e.g. all of the maven pages)
+|SITE            | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#217-site[site]      | site                | generate web site build with maven (e.g. all of the maven pages)
 |SITE            | site      | deploy              | deploy the site
 |SITE            | site      | run                 | run the site locally using https://www.eclipse.org/jetty/[**JETTY**] webserver
 |SITE            | site      | stage               | generate a local staging directory 
