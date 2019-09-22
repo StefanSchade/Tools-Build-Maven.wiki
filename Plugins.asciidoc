@@ -23,14 +23,14 @@ so the question is
 [options="header", col=3]
 |====
 |LIFECYCLE       | PLUGIN    | GOAL                | DESCRIPTION
-|CLEAN           | Clean     | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#211-clean[Clean]               | removes build artifacts
+|CLEAN           | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#211-clean[Clean]     | Clean               | removes build artifacts
 |DEFAULT         | compiler  | compile             | configure compiler and language level
 |DEFAULT         | compiler  | testCompile         | compiles tests
-|DEFAULT         | resources | resources           | associated with project classes
+|DEFAULT         | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#213-resources[resources] | resources           | associated with project classes
 |DEFAULT         | resources | testResources       | associated with test classes
 |DEFAULT         | resources | copy-resources      | moves files from one place to another
-|DEFAULT         | surefire  | test                | execute tests for the project
-|DEFAULT         | jar       | jar                 | build jar
+|DEFAULT         | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#214-Surefire-POJO-Test[surefire]  | test                | execute tests for the project
+|DEFAULT         | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#215-Jar[jar]       | jar                 | build jar
 |DEFAULT         | jar       | test-jar            | test the jar
 |DEFAULT         | deploy    | deploy              | deploy project
 |DEFAULT         | deploy    | deploy-file         | deploy a specific artifact (e.g. to a maven repo)
@@ -101,7 +101,7 @@ We can either run the Compile goal, clean does not run, or we run the lifecycle 
 
 ==== Resources
 
-==== Surefire
+==== Surefire POJO Test
 
 ==== Jar
 
