@@ -80,5 +80,33 @@ Use this section under the dependency section in the pom:
 ----
 
 We thus tell the pluggin to hook into the phase "initialize" (in the DEFAULT lifecycle) and clean any time we execute the DEFAULT Lifecycle
+This example is taken from the maven documentation
 
-===== Plugin: Clean
+==== Change Language Level
+
+If you change the language level in the pom and recompile, the Compiler plugin will pickup the new version
+
+[source, xml]
+----
+ <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <java.version>11</java.version>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+    </properties>
+----
+
+We can either run the Compile goal, clean does not run, or we run the lifecycle phase, clean does run.
+
+==== Resources
+
+==== Surefire
+
+==== Jar
+
+==== Deploy
+
+==== Site
+
+
