@@ -11,7 +11,7 @@
 
 * Project templates
 * Provided by maven, 3rd parties or you can make them yourself
-* good way to start off with a maven project, acctually IntelliJ also offers to use archtypes (incl. many 3rd party ones)
+* good way to start off with a maven project, acctually https://github.com/StefanSchade/IDE-IntelliJ/wiki/Maven[IntelliJ] also offers to use archtypes (incl. many 3rd party ones)
 
 
 == Standard Archtypes
