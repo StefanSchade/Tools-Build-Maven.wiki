@@ -48,7 +48,7 @@ Most of the pluggins will be configured in the pluggin configuration, exceptions
 
 === Details and Examples
 
-==== Lifecycle: CLEAN
+==== Clean
 
 * If we build multiple times, maven is not going to do anything, as it detects the files to be generated are already there
 * Most of the times we don't care about this, as maven will detect need to rebuild certain artifacts as the source changes
