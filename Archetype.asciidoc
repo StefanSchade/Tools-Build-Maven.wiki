@@ -23,6 +23,7 @@ Maven Website https://maven.apache.org/guides/introduction/introduction-to-arche
 `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-simple -DarchetypeVersion=1.4`
 
 * there is also a `site` archtype to generate web pages
+* Some archtypes are outdated, so one should check the pom for outdated stuff.
 
 
 == Enterprise Use Case
