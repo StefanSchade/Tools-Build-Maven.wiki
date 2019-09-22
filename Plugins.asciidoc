@@ -37,15 +37,48 @@ so the question is
 |SITE            | site      | site                | generate web site build with maven (e.g. all of the maven pages)
 |SITE            | site      | deploy              | deploy the site
 |SITE            | site      | run                 | run the site locally using https://www.eclipse.org/jetty/[**JETTY**] webserver
-|SITE            | site      | stage               | 
-|SITE            | site      | stage-deploy        |       
-|SITE            | site      | attach-descriptor   |            
-|SITE            | site      | jar                 | 
-|SITE            | site      | effective-site      |
+|SITE            | site      | stage               | generate a local staging directory 
+|SITE            | site      | stage-deploy        | different from deploy
+|SITE            | site      | attach-descriptor   | add a site xml file for search engines
+|SITE            | site      | jar                 | zip site up for deployment
+|SITE            | site      | effective-site      | closely linked to `attach-descriptor`
 |====
 
 Most of the pluggins will be configured in the pluggin configuration, exceptions (eg. Default/Deploy) will be configured in the pom.
 
-=== Details
+=== Details and Examples
 
-==== Lifecycle: Plugin: Compiler 
+==== Lifecycle: CLEAN
+
+* If we build multiple times, maven is not going to do anything, as it detects the files to be generated are already there
+* Most of the times we don't care about this, as maven will detect need to rebuild certain artifacts as the source changes
+* However after refactoring some old artifacts can stick and cause probelms
+
+TIP: Override defauld and tell maven to clean with every build. 
+
+Use this section under the dependency section in the pom:
+
+[source, xml]
+----
+  <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-clean-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                   <execution>
+                       <id>auto-clean</id>
+                       <phase>initialize</phase>
+                       <goals>
+                           <goal>clean</goal>
+                       </goals>
+                   </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+----
+
+We thus tell the pluggin to hook into the phase "initialize" (in the DEFAULT lifecycle) and clean any time we execute the DEFAULT Lifecycle
+
+===== Plugin: Clean
