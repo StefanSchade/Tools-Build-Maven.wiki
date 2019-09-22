@@ -23,71 +23,29 @@ so the question is
 [options="header", col=3]
 |====
 |LIFECYCLE       | PLUGIN    | GOAL                | DESCRIPTION
-|CLEAN           | Clean     | Clean               | removes build artifacts, by default from `/target` and subfolders
-|DEFAULT         | compiler  | compile             | configure compiler to be used and language level
-|DEFAULT         | compiler  | testCompile         |
-|DEFAULT         | surefire  | test                | 
-|DEFAULT         | jar       |         
-|DEFAULT         | deploy    | deploy  
-|DEFAULT         | deploy    | deploy-file       
-|SITE            | site      | site              
-|SITE            | site      | deploy              
-|SITE            | site      | run              
-|SITE            | site      | stage              
-|SITE            | site      | stage-deploy              
-|SITE            | site      | attach-descriptor              
-|SITE            | site      | jar              
-|SITE            | site      | effective-site
-|                |           |         
-|                |           |         
-|                |           |         
-|                |           |         
-|                |           |         
-|                |           |         
-|                |           |         
-|                |           |         
+|CLEAN           | Clean     | Clean               | removes build artifacts
+|DEFAULT         | compiler  | compile             | configure compiler and language level
+|DEFAULT         | compiler  | testCompile         | compiles tests
+|DEFAULT         | resources | resources           | associated with project classes
+|DEFAULT         | resources | testResources       | associated with test classes
+|DEFAULT         | resources | copy-resources      | moves files from one place to another
+|DEFAULT         | surefire  | test                | execute tests for the project
+|DEFAULT         | jar       | jar                 | build jar
+|DEFAULT         | jar       | test-jar            | test the jar
+|DEFAULT         | deploy    | deploy              | deploy project
+|DEFAULT         | deploy    | deploy-file         | deploy a specific artifact (e.g. to a maven repo)
+|SITE            | site      | site                | generate web site build with maven (e.g. all of the maven pages)
+|SITE            | site      | deploy              | deploy the site
+|SITE            | site      | run                 | run the site locally using https://www.eclipse.org/jetty/[**JETTY**] webserver
+|SITE            | site      | stage               | 
+|SITE            | site      | stage-deploy        |       
+|SITE            | site      | attach-descriptor   |            
+|SITE            | site      | jar                 | 
+|SITE            | site      | effective-site      |
 |====
 
-=== Lifecycle: CLEAN
+Most of the pluggins will be configured in the pluggin configuration, exceptions (eg. Default/Deploy) will be configured in the pom.
 
-==== Plugin: Compiler
+=== Details
 
-===== Goal: CLEAN
-
-* has only one goal CLEAN
-* purpouse: remove files generated during build
-* by default removes target directory project root and submodule root folders
-
-=== Lifecycel DEFAULT
-
-==== Plugin: Compiler
-
-
-===== Goal: 
-
-* 
-
-===== Goal: 
-
-* 
-
-===== Goal: 
-
-* 
-
-=== Lifecycel SITE
-
-==== Goal: Site
-
-* 
-
-==== Goal: Site
-
-* 
-
-
-==== Goal: Site
-
-* 
-
-
+==== Lifecycle: Plugin: Compiler 
