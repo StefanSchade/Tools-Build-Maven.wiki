@@ -7,7 +7,7 @@
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Dependencies[Dependencies]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Coordinates[Coordinates]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Repositories[Repositories]
-* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Archetype[Archetype]
+* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Archetype[Archetypes]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Plugins[Plugins]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Alternate-JVM-Languages[Alternate JVM Languages]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Troubleshooting[Troubleshooting]
