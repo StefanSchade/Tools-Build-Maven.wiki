@@ -22,14 +22,26 @@ so the question is
 
 [options="header", col=3]
 |====
-|LIFECYCLE       | PLUGIN    | GOAL
-|CLEAN           | Clean     | Clean        
-|DEFAULT         | compiler  | compile        
-|DEFAULT         | compiler  |         
-|DEFAULT         | surefire  | test        
+|LIFECYCLE       | PLUGIN    | GOAL                | DESCRIPTION
+|CLEAN           | Clean     | Clean               | removes build artifacts, by default from `/target` and subfolders
+|DEFAULT         | compiler  | compile             | configure compiler to be used and language level
+|DEFAULT         | compiler  | testCompile         |
+|DEFAULT         | surefire  | test                | 
 |DEFAULT         | jar       |         
 |DEFAULT         | deploy    | deploy  
 |DEFAULT         | deploy    | deploy-file       
+|SITE            | site      | site              
+|SITE            | site      | deploy              
+|SITE            | site      | run              
+|SITE            | site      | stage              
+|SITE            | site      | stage-deploy              
+|SITE            | site      | attach-descriptor              
+|SITE            | site      | jar              
+|SITE            | site      | effective-site
+|                |           |         
+|                |           |         
+|                |           |         
+|                |           |         
 |                |           |         
 |                |           |         
 |                |           |         
