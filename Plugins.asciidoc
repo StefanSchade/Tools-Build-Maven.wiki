@@ -20,10 +20,52 @@ so the question is
 
 == Overview
 
+[col=2]
+|====
+|a|b
+|a|b
+|====
 
-== Lifecycle CLEAN
+=== Lifecycle: CLEAN
+
+==== Plugin: Compiler
+
+===== Goal: CLEAN
 
 * has only one goal CLEAN
 * purpouse: remove files generated during build
 * by default removes target directory project root and submodule root folders
+
+=== Lifecycel DEFAULT
+
+==== Plugin: Compiler
+
+
+===== Goal: 
+
+* 
+
+===== Goal: 
+
+* 
+
+===== Goal: 
+
+* 
+
+=== Lifecycel SITE
+
+==== Goal: Site
+
+* 
+
+==== Goal: Site
+
+* 
+
+
+==== Goal: Site
+
+* 
+
 
