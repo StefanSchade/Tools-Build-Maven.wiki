@@ -23,7 +23,7 @@ so the question is
 [options="header", col=3]
 |====
 |LIFECYCLE       | PLUGIN    | GOAL                | DESCRIPTION
-|CLEAN           | Clean     | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#211-lifecycle-clean[Clean]               | removes build artifacts
+|CLEAN           | Clean     | https://github.com/StefanSchade/Tools-Build-Maven/wiki/Plugins#211-clean[Clean]               | removes build artifacts
 |DEFAULT         | compiler  | compile             | configure compiler and language level
 |DEFAULT         | compiler  | testCompile         | compiles tests
 |DEFAULT         | resources | resources           | associated with project classes
