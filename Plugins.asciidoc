@@ -110,3 +110,6 @@ We can either run the Compile goal, clean does not run, or we run the lifecycle 
 ==== Site
 
 
+=== Create custom plugins
+
+See the resources in the https://maven.apache.org/plugin-developers/index.html[Maven Plugin Developer Center], especially the https://maven.apache.org/guides/plugin/guide-java-plugin-development.html['Hello World' Example] provided there.
