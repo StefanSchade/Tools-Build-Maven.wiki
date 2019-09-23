@@ -101,9 +101,25 @@ We can either run the Compile goal, clean does not run, or we run the lifecycle 
 
 ==== Resources
 
+https://maven.apache.org/plugins/maven-resources-plugin/[Apache documentation of resources plugin]
+
 A couple of goals (see table). https://github.com/StefanSchade/Tools-Build-Maven/wiki/Standard-Directory-Layout[Normaly], ressources are kept in a special folder apart from the souce, maven can copy them over to the output class directories, so the ressources get packaged up with the classes in a Jar.
 
+Typical Configuration
+
+* Specifying the resource directory
+* Filtering
+
 ==== Surefire POJO Test
+
+It runs tests out of your project. It has POJO Capability
+
+* Create Class ending in Test (`HelloWorldTest.java`)
+* Create Methods in the new class starting with test (`testHelloWorld()`)
+
+These methods will be run in the build
+
+
 
 ==== Jar
 
