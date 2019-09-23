@@ -117,11 +117,12 @@ It runs tests out of your project. It has POJO Capability
 * Create Class ending in Test (`HelloWorldTest.java`)
 * Create Methods in the new class starting with test (`testHelloWorld()`)
 
-These methods will be run in the build
-
-
+These methods will be run in the build and standard test reports in xml and txt will be included in the target directory.
 
 ==== Jar
+
+* Manifest Customization
+* Executable JAR
 
 ==== Deploy
 
