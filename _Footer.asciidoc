@@ -1,6 +1,7 @@
 === Sources
 
 * https://www.udemy.com/apache-maven-beginner-to-guru/[Apache Maven: Beginner to Guru] https://www.udemy.com/user/john-thompson-2/[(John Thompson, Udemy)] 2019
+* https://maven.apache.org/index.html#[Offical Documentation]
 
 ---
 
