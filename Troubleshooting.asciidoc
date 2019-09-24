@@ -9,6 +9,8 @@
 
 https://stackoverflow.com/questions/25911623/problems-using-maven-and-ssl-behind-proxy
 
+https://stackoverflow.com/questions/9619030/resolving-javax-net-ssl-sslhandshakeexception-sun-security-validator-validatore
+
 == Maven Central not available
 
 === Occurence:
