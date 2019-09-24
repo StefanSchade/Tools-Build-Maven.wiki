@@ -10,9 +10,10 @@
 == Plugins General
 
 * Maven is just a framework to run plugins within
-* 80% of the time standard plugins
+* 80% of the time standard plugins are used
+* there are plenty of 3rd party pluggins, e.g. for spring boot
 
-so the question is
+so the question is:
 
 * how to use these
 * how to configure them for different usecases
