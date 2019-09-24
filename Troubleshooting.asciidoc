@@ -83,3 +83,35 @@ If it is the proxy thing, edit ${user.home}/.m2/settings.xml and set this.
 </settings>
 ----
 
+
+
+== Compile Plugin
+
+=== Occurence:
+
+Build failure in Java Project Build
+
+=== Description:
+
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] Source option 5 is no longer supported. Use 6 or later.
+[ERROR] Target option 1.5 is no longer supported. Use 1.6 or later.
+[INFO] 2 errors 
+
+=== Analysis:
+
+Source and Target java version have to be specified
+
+=== Solution:
+
+edit pom.xml
+
+[source, xml]
+----
+<properties>
+    <maven.compiler.source>1.8</maven.compiler.source>
+    <maven.compiler.target>1.8</maven.compiler.target>
+</properties>
+----
