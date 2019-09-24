@@ -116,7 +116,7 @@ edit pom.xml
 </properties>
 ----
 
-For Java 11, use (works for all java versions)
+For Java 11, use (works for all java versions above 6, even if they are not on your system)
 
 [source, xml]
 ----
