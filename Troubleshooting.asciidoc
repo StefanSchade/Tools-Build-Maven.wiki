@@ -13,6 +13,10 @@ https://stackoverflow.com/questions/9619030/resolving-javax-net-ssl-sslhandshake
 
 https://kb.novaordis.com/index.php/Configure_Maven_to_Skip_SSL_Certificate_Verification
 
+https://kb.novaordis.com/index.php/Configure_a_Java_HTTP_Client_to_Accept_Self-Signed_Certificates
+
+
+
 == Maven Central not available
 
 === Occurence:
