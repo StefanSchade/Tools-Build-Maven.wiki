@@ -11,6 +11,8 @@ https://stackoverflow.com/questions/25911623/problems-using-maven-and-ssl-behind
 
 https://stackoverflow.com/questions/9619030/resolving-javax-net-ssl-sslhandshakeexception-sun-security-validator-validatore
 
+https://kb.novaordis.com/index.php/Configure_Maven_to_Skip_SSL_Certificate_Verification
+
 == Maven Central not available
 
 === Occurence:
