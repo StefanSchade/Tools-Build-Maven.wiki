@@ -50,6 +50,10 @@ override version
 * your project becomes more 
 
 
+== proxy settings
 
+out of the box a proxy
+
+https://stackoverflow.com/questions/41187743/jhipster-configure-maven-wrapper-proxy
 
 
