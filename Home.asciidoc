@@ -10,7 +10,6 @@
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Archetype[Archetypes]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Plugins[Plugins]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Alternate-JVM-Languages[Alternate JVM Languages]
-* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Troubleshooting[Troubleshooting]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Nexus[Nexus]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Testing[Testing]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Troubleshooting[Troubleshooting]
