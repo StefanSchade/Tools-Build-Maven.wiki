@@ -115,3 +115,17 @@ edit pom.xml
     <maven.compiler.target>1.8</maven.compiler.target>
 </properties>
 ----
+
+
+For Java 11, use
+
+[source, xml]
+----
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <java.version>11</java.version>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+    </properties>
+----
