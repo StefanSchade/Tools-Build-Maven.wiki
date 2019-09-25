@@ -36,3 +36,6 @@
 | url           |project site
 | description   | basic description of your project
 |====
+
+
+https://maven.apache.org/ref/3.6.2/maven-model/maven.html[Complete Reference is here]
