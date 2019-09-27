@@ -13,9 +13,17 @@
 * **Dependency** is an artifact your Maven project depends upon
   ** JAR
   ** POM
-* **Transitive Dep** A dependency of a dependency of yours
+
+* **Transitive Dependency** A dependency of a dependency of yours
   ** this can go many layers deep
   ** Cyclic dependencies are not allowed
 
 Dependency Mgmt Allows project authors to specifz... 
 
+== Where to find Dependencies
+
+You can browse https://mvnrepository.com/[Maven-Repository here]. 
+
+* Search for requested package e.g. logback
+* alpha Versions in pink and below that the stable versions
+* Dependency coordinates provided
