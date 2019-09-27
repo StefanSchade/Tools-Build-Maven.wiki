@@ -27,3 +27,10 @@ You can browse https://mvnrepository.com/[Maven-Repository here].
 * Search for requested package e.g. logback
 * alpha Versions in pink and below that the stable versions
 * Dependency coordinates provided
+
+
+== Scope Tag
+
+<scope>test</scope>
+
+means that this dependency is only included for tests
