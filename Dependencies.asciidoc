@@ -41,3 +41,4 @@ means that this dependency is only included for tests
 * specify everything in parent and use dependency management tag
 * children then inherrit
 
+Easier to update versions consistently etc.
