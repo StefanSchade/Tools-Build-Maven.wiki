@@ -34,3 +34,10 @@ You can browse https://mvnrepository.com/[Maven-Repository here].
 <scope>test</scope>
 
 means that this dependency is only included for tests
+
+== Multi Module Projects
+
+* It is bad practice to have dependencies all over the place
+* specify everything in parent and use dependency management tag
+* children then inherrit
+
