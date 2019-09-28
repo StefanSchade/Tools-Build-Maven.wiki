@@ -7,7 +7,6 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-This is the https://maven.apache.org/pom.html[POM reference from Apache]
 
 == POM = Project Object Model
 
@@ -39,5 +38,6 @@ This is the https://maven.apache.org/pom.html[POM reference from Apache]
 | description   | basic description of your project
 |====
 
+This is the https://maven.apache.org/pom.html[POM reference from Apache]
 
 https://maven.apache.org/ref/3.6.2/maven-model/maven.html[Complete Reference is here]
