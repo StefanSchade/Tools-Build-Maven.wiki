@@ -7,7 +7,7 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-See https://maven.apache.org/pom.html[here]
+This is the https://maven.apache.org/pom.html[POM reference from Apache]
 
 == POM = Project Object Model
 
