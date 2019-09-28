@@ -13,7 +13,27 @@
 * reusability of modules accross projects (e.g. email-sending-module)
 * Maintainability easier to start of in modules, then to refactor later
 
-== 
+== Create Multi-Maven-Project
+
+* Create Maven Project from your IDE without archetype
+* delete Source folder as parent project in a multi-maven-project does not contain code
+* make your project a parent project by editing the pom: <packaging>pom</packaging> (pom is a contianer for submodules)
+* create a core module (subproject):
+  ** right click on project name 
+  ** new
+  ** new module
+  ** follow dialoges
+  ** just specify the artifact id as the group id and version are inherrited from parent
+  ** artifactID can be a sub specifier (core)
+* now we have 2 pom.xml, in the dependent one we have a parent tag
+* linked in IntelliJ gutter
+
+
+
+
+enable auto import 
+
+ 
 
 
 
