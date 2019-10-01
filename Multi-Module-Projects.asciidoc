@@ -28,7 +28,7 @@
 * now we have 2 pom.xml, in the dependent one we have a parent tag
 * linked in IntelliJ gutter
 
-central pom is called "core" pom
+
 
 
 
