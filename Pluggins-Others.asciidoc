@@ -9,3 +9,6 @@
 
 == JaCoCo
 
+== Maven WAR
+
+== Maven Cargo
