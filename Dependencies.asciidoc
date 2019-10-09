@@ -45,3 +45,6 @@ Easier to update versions consistently etc.
 
 * Instead of copying the whole dependency to the child, just copy groupId and artifactId, the versionId will be inherrited
 
+== Dependency to a local jar
+
+example lombock installation in Tim Buchalkas Spring course
