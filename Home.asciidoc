@@ -2,6 +2,7 @@
 
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Getting-Started:-Handling[Getting Started: Handling and Basic Comands]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Getting-Started:-Project[Getting Started: Setting up a First Project]
+* https://github.com/StefanSchade/Tools-Build-Maven//wiki/Multi-Module-Project[Multi-Module-Project]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Project-Object-Model-(pom.xml)[Project Object Model (pom.xml)]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Wagon[Maven Wagon]
 * https://github.com/StefanSchade/Tools-Build-Maven//wiki/Build-Lifecycle[Build Lifecycles]
