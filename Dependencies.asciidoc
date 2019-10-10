@@ -47,4 +47,8 @@ Easier to update versions consistently etc.
 
 == Dependency to a local jar
 
+* download local jar
+* create lib folder in parent mvn project
+
+
 example lombock installation in Tim Buchalkas Spring course
