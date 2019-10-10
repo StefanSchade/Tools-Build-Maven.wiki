@@ -24,10 +24,11 @@
   ** new module
   ** follow dialoges
   ** just specify the artifact id as the group id and version are inherrited from parent
-  ** artifactID can be a sub specifier (core)
+  ** artifactID can be a sub specifier (e.g. core)
 * now we have 2 pom.xml, in the dependent one we have a parent tag
 * linked in IntelliJ gutter
 
+The process can be repeated for further modules (satelite) - however the dependencies have not to be updated there. if the satelite inherrits from the core, all depenecies will be taken along.
 
 
 
