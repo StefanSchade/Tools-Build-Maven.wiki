@@ -17,7 +17,7 @@
 
 * Create Maven Project from your IDE without archetype
 * delete Source folder as parent project in a multi-maven-project does not contain code
-* make your project a parent project by editing the pom: <packaging>pom</packaging> (pom is a contianer for submodules)
+* make original project a parent project by editing the pom: <packaging>pom</packaging> (pom is a contianer for submodules)
 * create a core module (subproject):
   ** right click on project name 
   ** new
