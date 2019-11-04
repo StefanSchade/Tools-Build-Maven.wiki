@@ -1,9 +1,6 @@
 === Sources
 
-* https://www.udemy.com/apache-maven-beginner-to-guru/[Apache Maven: Beginner to Guru] https://www.udemy.com/user/john-thompson-2/[(John Thompson, Udemy)] 2019
-* https://maven.apache.org/index.html#[Offical Documentation]
-* http://files.zeroturnaround.com/pdf/Maven-cheat-sheet.pdf?_ga=2.24884274.903920931.1569237536-1169479610.1569237536[CheatSheet]
-* https://winterbe.com/posts/2018/08/29/migrate-maven-projects-to-java-11-jigsaw/[Migration to Java 11]
+* https://www.udemy.com/course/spring-framework-5-beginner-to-guru/[Spring 5: Beginner to Guru] https://www.udemy.com/user/john-thompson-2/[(John Thompson, Udemy)] 2019
 
 ---
 
